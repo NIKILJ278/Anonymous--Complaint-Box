@@ -33,7 +33,7 @@ set `DEMO_SEED=0` to start empty. Real students (USN001–USN030) join the same 
 
 ## Live deployment
 
-Live at https://anonymous-complaint-box-nine.vercel.app (Vercel: the web app and both servers as Python functions, `vercel.json`); see
+Live at https://anonymous-complaint-box-pi.vercel.app (Vercel: the web app and both servers as Python functions, `vercel.json`); see
 [`docs/DEPLOY.md`](docs/DEPLOY.md). The **Server log** page (`/logs`) shows what the backend checks for each request.
 
 ## Test
